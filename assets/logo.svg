@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logotipo do ARA 430 Metrô: círculo vermelho de estação com a faixa 430 sobre azulejos azuis e linhas do mapa">
+  <title>ARA 430 Metrô</title>
+  <rect width="240" height="240" rx="18" fill="#f4f8fb"/>
+  <path d="M0 60 H240 M0 120 H240 M0 180 H240 M60 0 V240 M120 0 V240 M180 0 V240" stroke="#c9dcea" stroke-width="3"/>
+  <rect x="3" y="3" width="54" height="54" fill="#dcebf6"/>
+  <rect x="183" y="183" width="54" height="54" fill="#dcebf6"/>
+  <polyline points="18,206 74,206 74,158 128,158" fill="none" stroke="#2e7d32" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="222,34 166,34 166,82 112,82" fill="none" stroke="#1565c0" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="18" cy="206" r="8" fill="#ffffff" stroke="#2e7d32" stroke-width="5"/>
+  <circle cx="222" cy="34" r="8" fill="#ffffff" stroke="#1565c0" stroke-width="5"/>
+  <circle cx="120" cy="120" r="62" fill="#0d2c54" stroke="#e53935" stroke-width="17"/>
+  <rect x="34" y="104" width="172" height="32" fill="#0d2c54"/>
+  <text x="120" y="129" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" letter-spacing="5" fill="#ffffff">430</text>
+</svg>

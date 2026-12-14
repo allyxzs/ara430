@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Mapa de metrô do monorepo de exemplo do ARA 430: 12 estações em 4 linhas, 13 baldeações, 1 ciclo">
+<title>ARA 430 Metrô — mapa do monorepo de exemplo</title>
+<rect width="820" height="460" fill="#f4f8fb"/>
+<line x1="0" y1="0" x2="0" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="41" y1="0" x2="41" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="82" y1="0" x2="82" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="123" y1="0" x2="123" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="164" y1="0" x2="164" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="205" y1="0" x2="205" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="246" y1="0" x2="246" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="287" y1="0" x2="287" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="328" y1="0" x2="328" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="369" y1="0" x2="369" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="410" y1="0" x2="410" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="451" y1="0" x2="451" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="492" y1="0" x2="492" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="533" y1="0" x2="533" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="574" y1="0" x2="574" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="615" y1="0" x2="615" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="656" y1="0" x2="656" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="697" y1="0" x2="697" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="738" y1="0" x2="738" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="779" y1="0" x2="779" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="820" y1="0" x2="820" y2="460" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="0" x2="820" y2="0" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="41" x2="820" y2="41" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="82" x2="820" y2="82" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="123" x2="820" y2="123" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="164" x2="820" y2="164" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="205" x2="820" y2="205" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="246" x2="820" y2="246" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="287" x2="820" y2="287" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="328" x2="820" y2="328" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="369" x2="820" y2="369" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="410" x2="820" y2="410" stroke="#c9dcea" stroke-width="2"/>
+<line x1="0" y1="451" x2="820" y2="451" stroke="#c9dcea" stroke-width="2"/>
+<rect x="3" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="3" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="85" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="85" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="167" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="167" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="249" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="249" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="331" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="331" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="413" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="413" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="495" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="495" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="577" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="577" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="659" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="659" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="741" y="3" width="35" height="35" fill="#dcebf6"/>
+<rect x="741" y="422" width="35" height="35" fill="#dcebf6"/>
+<rect x="150" y="52" width="520" height="58" rx="6" fill="#0d2c54" stroke="#ffffff" stroke-width="3"/>
+<circle cx="196" cy="81" r="19" fill="none" stroke="#e53935" stroke-width="7"/>
+<rect x="172" y="74" width="48" height="14" fill="#0d2c54"/>
+<text x="196" y="86" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#ffffff">430</text>
+<text x="428" y="79" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="bold" letter-spacing="3" fill="#ffffff">ESTAÇÃO METRÔ</text>
+<text x="428" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#bcd6f2">Cada pacote, uma estação — monorepo de exemplo, 12 estações</text>
+<line x1="764" y1="128" x2="56" y2="128" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="764" y1="128" x2="528" y2="128" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="292" y1="191" x2="56" y2="128" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="292" y1="254" x2="56" y2="128" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="292" y1="254" x2="292" y2="380" stroke="#c62828" stroke-width="3" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="292" y1="128" x2="56" y2="128" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="292" y1="317" x2="56" y2="254" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="292" y1="380" x2="292" y2="254" stroke="#c62828" stroke-width="3" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="528" y1="128" x2="292" y2="317" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="528" y1="128" x2="56" y2="254" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="764" y1="191" x2="292" y2="191" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="764" y1="191" x2="292" y2="254" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<line x1="764" y1="191" x2="528" y2="128" stroke="#90a4ae" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+<polyline points="764,128 764,191" fill="none" stroke="#c62828" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+<polyline points="56,128 56,191 56,254 292,191 292,254 292,317 292,380 528,128" fill="none" stroke="#2e7d32" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+<circle cx="764" cy="128" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="764" cy="128" r="7" fill="#ffffff" stroke="#c62828" stroke-width="4"/>
+<text x="750" y="132" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">admin</text>
+<circle cx="292" cy="191" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="292" cy="191" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="306" y="195" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">api</text>
+<circle cx="292" cy="254" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="292" cy="254" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="306" y="258" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">auth</text>
+<circle cx="56" cy="128" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="56" cy="128" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="70" y="132" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">dados</text>
+<circle cx="292" cy="128" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="292" cy="128" r="7" fill="#ffffff" stroke="#1565c0" stroke-width="4"/>
+<text x="306" y="132" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">gerador</text>
+<circle cx="292" cy="317" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="292" cy="317" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="306" y="321" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">icones</text>
+<circle cx="56" cy="191" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="70" y="195" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">legado</text>
+<circle cx="56" cy="317" r="7" fill="#ffffff" stroke="#ef6c00" stroke-width="4"/>
+<text x="70" y="321" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">raiz</text>
+<circle cx="292" cy="380" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="292" cy="380" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="306" y="384" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">sessao</text>
+<circle cx="56" cy="254" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="56" cy="254" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="70" y="258" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">tema</text>
+<circle cx="528" cy="128" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="528" cy="128" r="7" fill="#ffffff" stroke="#2e7d32" stroke-width="4"/>
+<text x="542" y="132" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">ui</text>
+<circle cx="764" cy="191" r="11" fill="#ffffff" stroke="#263238" stroke-width="2.5"/>
+<circle cx="764" cy="191" r="7" fill="#ffffff" stroke="#c62828" stroke-width="4"/>
+<text x="750" y="195" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#102a43">web</text>
+<line x1="56" y1="414" x2="82" y2="414" stroke="#c62828" stroke-width="7" stroke-linecap="round"/>
+<text x="89" y="419" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#102a43">Linha Apps (2)</text>
+<line x1="204" y1="414" x2="230" y2="414" stroke="#1565c0" stroke-width="7" stroke-linecap="round"/>
+<text x="237" y="419" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#102a43">Linha Ferramentas (1)</text>
+<line x1="401" y1="414" x2="427" y2="414" stroke="#2e7d32" stroke-width="7" stroke-linecap="round"/>
+<text x="434" y="419" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#102a43">Linha Packages (8)</text>
+<line x1="577" y1="414" x2="603" y2="414" stroke="#ef6c00" stroke-width="7" stroke-linecap="round"/>
+<text x="610" y="419" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#102a43">Linha Raiz (1)</text>
+<text x="410" y="444" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#455a64">13 baldeações · 1 ciclo · 1 órfão · 2 divergentes · ordem de build parcial com 8 estações</text>
+</svg>
