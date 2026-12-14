@@ -1,0 +1,9 @@
+{
+  "name": "@cidade/admin",
+  "version": "2.0.0",
+  "dependencies": {
+    "@cidade/dados": "workspace:*",
+    "@cidade/ui": "workspace:*",
+    "react": "^18.2.0"
+  }
+}
