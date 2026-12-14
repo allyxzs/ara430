@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara430
+          ./bin/ara430 --version
+          node --test tests/*.test.ts
+      - name: Demonstração e scan do exemplo
+        run: |
+          ./bin/ara430 demo
+          ./bin/ara430 scan exemplo || test $? -eq 1
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara430 grafico > assets/grafico.svg
+          git diff --exit-code assets/grafico.svg
