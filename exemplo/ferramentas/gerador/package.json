@@ -1,0 +1,7 @@
+{
+  "name": "@cidade/gerador",
+  "version": "0.3.0",
+  "dependencies": {
+    "@cidade/dados": "workspace:*"
+  }
+}
