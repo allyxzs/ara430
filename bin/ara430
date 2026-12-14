@@ -1,0 +1,6 @@
+#!/bin/sh
+# ARA 430 Metrô — lançador. TypeScript com tipos erasáveis no Node 22+
+# (type stripping nativo), zero dependências, sem etapa de build.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
