@@ -1,0 +1,9 @@
+{
+  "name": "@cidade/api",
+  "version": "1.2.0",
+  "dependencies": {
+    "@cidade/dados": "workspace:*",
+    "axios": "^1.6.0",
+    "zod": "^3.22.0"
+  }
+}
