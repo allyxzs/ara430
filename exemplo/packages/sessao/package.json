@@ -1,0 +1,7 @@
+{
+  "name": "@cidade/sessao",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cidade/auth": "workspace:*"
+  }
+}
