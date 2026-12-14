@@ -1,0 +1,7 @@
+{
+  "name": "@cidade/icones",
+  "version": "1.4.0",
+  "dependencies": {
+    "@cidade/tema": "workspace:*"
+  }
+}
