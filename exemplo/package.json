@@ -1,0 +1,12 @@
+{
+  "name": "@cidade/raiz",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
