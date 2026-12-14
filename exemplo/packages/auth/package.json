@@ -1,0 +1,9 @@
+{
+  "name": "@cidade/auth",
+  "version": "1.0.0",
+  "dependencies": {
+    "@cidade/dados": "workspace:*",
+    "@cidade/sessao": "workspace:*",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
