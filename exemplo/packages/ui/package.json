@@ -1,0 +1,9 @@
+{
+  "name": "@cidade/ui",
+  "version": "3.0.0",
+  "dependencies": {
+    "@cidade/icones": "workspace:*",
+    "@cidade/tema": "workspace:*",
+    "react": "^18.2.0"
+  }
+}
